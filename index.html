@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>File Upload Application</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📁 File Upload Application</h1>
+
+        <div class="upload-section">
+            <input type="file" id="fileInput" multiple>
+            <button class="upload-btn" onclick="document.getElementById('fileInput').click()">
+                📤 Choose Files to Upload
+            </button>
+            <div id="fileInfo" class="file-info">
+                <p><strong>Selected:</strong> <span id="fileName"></span></p>
+                <p><strong>Type:</strong> <span id="fileType"></span></p>
+                <p><strong>Size:</strong> <span id="fileSize"></span></p>
+            </div>
+            <div id="uploadStatus" class="upload-status"></div>
+        </div>
+
+        <div class="files-section">
+            <h2>📋 Uploaded Files</h2>
+            <ul id="fileList" class="file-list">
+                <li class="empty-state">
+                    <p>No files uploaded yet</p>
+                    <p>Upload a file to see it here</p>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="/static/js/app.js"></script>
+</body>
+</html>
